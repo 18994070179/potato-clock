@@ -1,0 +1,4 @@
+# tkinter 是 Python 内置模块，无需额外安装
+# Linux 用户：sudo apt install python3-tk
+# macOS 用户：tcl-tk 随 Python 发行版自带
+# Windows 用户：tkinter 预装
